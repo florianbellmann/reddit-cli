@@ -105,3 +105,4 @@ dist
 
 feeds.json
 oldFeeds.json
+.DS_Store
