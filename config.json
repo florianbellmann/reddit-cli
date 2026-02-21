@@ -1,0 +1,27 @@
+{
+  "feedsFile": "feeds.md",
+  "historyFile": "oldFeeds.json",
+  "historyRetentionDays": 10,
+  "reddit": {
+    "limitPerFeed": 8,
+    "timeRange": "week"
+  },
+  "llm": {
+    "provider": "claude",
+    "claude": {
+      "model": "claude-3-sonnet-20240229",
+      "temperature": 0.2,
+      "maxTokens": 800
+    },
+    "codexCli": {
+      "command": "codex",
+      "args": ["--mode", "chat"],
+      "environment": {}
+    }
+  },
+  "trends": {
+    "provider": "tavily",
+    "maxResults": 3,
+    "searchDepth": "advanced"
+  }
+}
