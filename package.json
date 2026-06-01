@@ -22,6 +22,7 @@
   "homepage": "https://github.com/florianbellmann/reddit-cli#readme",
   "dependencies": {
     "inquirer": "^8.1.2",
+    "ora": "^5.4.1",
     "rss-parser": "^3.12.0",
     "terminal-kit": "^2.1.6"
   }
